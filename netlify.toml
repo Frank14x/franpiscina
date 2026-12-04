@@ -1,0 +1,5 @@
+[build]
+  # Install dependencies if they aren't already present (Netlify CI installs them
+  # automatically; this covers environments that run the build command directly).
+  command = "([ -x node_modules/.bin/tsc ] || npm ci --include=dev) && npm run build"
+  publish = "dist"
